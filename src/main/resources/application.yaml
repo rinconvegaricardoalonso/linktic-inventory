@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: Inventory
+  datasource:
+    url: jdbc:mysql://mysqldb:3306/linktic?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    username: root
+    password: admin
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  port: 8081
+
+services:
+  products:
+    url: http://products:8080
+
+security:
+  api-key: TFBROVJETjczMFhTUQ==

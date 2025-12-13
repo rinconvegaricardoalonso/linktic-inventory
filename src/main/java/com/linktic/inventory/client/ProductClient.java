@@ -35,9 +35,9 @@ public class ProductClient {
                 .retrieve()
                 .bodyToMono(ProductDto.class)
                 .retryWhen(
-                        Retry.fixedDelay(3, Duration.ofSeconds(1)) // 3 reintentos cada 1s
+                        Retry.fixedDelay(3, Duration.ofSeconds(1))
                                 .filter(throwable -> throwable instanceof WebClientRequestException)
                 )
-                .block(); // OK because Inventory is not reactive
+                .block();
     }
 }

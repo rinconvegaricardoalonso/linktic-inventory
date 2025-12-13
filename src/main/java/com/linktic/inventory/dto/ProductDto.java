@@ -1,5 +1,9 @@
 package com.linktic.inventory.dto;
 
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
 /**
  * Data Transfer Object (DTO) representing product information exchanged between
  * layers of the application or exposed through API responses.
@@ -8,6 +12,9 @@ package com.linktic.inventory.dto;
  * representations, ensuring better encapsulation, validation, and flexibility
  * when exposing product-related data.
  */
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
 public class ProductDto {
 
     /**
